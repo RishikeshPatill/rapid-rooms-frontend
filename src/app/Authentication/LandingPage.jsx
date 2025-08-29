@@ -198,10 +198,10 @@ const LandingPage = () => {
 
       </div>
 
-      <div className='bg-white h-[20%] w-full p-8 flex flex-col items-center justify-center'>
-        <h1 className='text-4xl text-[#3988ff] font-sans font-medium '>Ready to get started</h1>        
+      <div className='bg-[#3988ff] h-[20%] w-full p-8 flex flex-col items-center justify-center'>
+        <h1 className='text-4xl text-white font-sans font-medium '>Ready to get started</h1>        
         <button className='text-xl px-20 py-3 pb-3.5 font-sans text-black hover:bg-black hover:text-white mt-5 bg-[#FFFF00] shadow hover:shadow-xl rounded-full'>Create Account</button>
-        <h4 className='text-xl text-[#3988ff] font-sm mt-5 font-sans'>© {new Date().getFullYear()} Rapid Rooms. All rights reserved.</h4>
+        <h4 className='text-xl text-white font-sm mt-5 font-sans'>© {new Date().getFullYear()} Rapid Rooms. All rights reserved.</h4>
 
       </div>
 

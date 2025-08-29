@@ -3,7 +3,7 @@ import React from 'react'
 const Header = () => {
   return (
     <div className='flex flex-row justify-between items-center p-1 pr-8 pl-8 bg-white'>
-      <h3 className='text-2xl text-black font-sans font-medium '>RapidRooms</h3>
+      <h3 className='text-2xl text-black font-sans font-medium'>RapidRooms</h3>
       <div className='flex flex-row  items-center justify-between ml-16'>
         <h4 className='text-black hover:text-[#3988ff] font-sm mt-6 mb-6 font-sans mr-8'>Explore rooms</h4>
         <h4 className='text-black hover:text-[#3988ff] font-sm mt-6 mb-6 font-sans mr-8'>Community</h4>
